@@ -17,8 +17,6 @@ const noteModel = mongoose.model("notes", notesSchema)
 module.exports = noteModel
 
 
-
-
 /*
 CRUD operation ka mtlb hota h ki humlog database mei data ko create, read, update & delete kr skte h
 

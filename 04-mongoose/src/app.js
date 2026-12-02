@@ -66,7 +66,6 @@ DELETE --> /notes/:id --> delete note
 PATCH --> /notes/:id --> update note
 */
 
-
 /*
 const notes = await noteModel.findOne({
         "title": "first note prt 2"
